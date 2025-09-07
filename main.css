@@ -1,0 +1,142 @@
+body{
+    background-color: #363732;
+}
+
+h2{
+    padding-left: 2%;
+    margin: 0%;
+}
+
+#recipe{
+    background-color: #DCE1E9;
+    width: 95%;
+    height: 100%;
+    border-radius: 25px;
+    border: 1px solid black;
+    margin: auto;
+    overflow-x: hidden;
+    visibility: hidden;
+}
+
+.title{
+    text-align: center;
+}
+
+#getRandom {
+    margin-left: 40%;
+    width: 20%;
+    font-size: large;
+    padding: 5px;
+    border-radius: 10px;
+    border: 1px solid black;
+    text-align: center;
+    align-content: center;
+    background-color: rgb(224, 216, 222);
+    visibility: hidden;
+}
+
+#left{
+    margin-left: 40%;
+    visibility: hidden;
+}
+
+#right{
+    visibility: hidden;
+}
+
+.btn{
+    margin-top: 1%;
+    width: 10%;
+    font-size: large;
+    padding: 5px;
+    border-radius: 10px;
+    border: 1px solid black;
+    text-align: center;
+    align-content: center;
+    background-color: rgb(224, 216, 222);
+}
+
+.btnContainer{
+    display: flex;
+}
+
+#ingredients{
+    margin-left: 2%;
+}
+
+#ingredientTitle{
+    visibility: hidden;
+}
+
+#instructions{
+    float: right;
+    margin-left: 4%;
+    margin-right: 2%;
+}
+
+#mealImg{
+    float: right;
+    margin-left: 2.5%;
+    margin-bottom: 2%;
+    max-height: fit-content;
+    border: 4px solid black;
+    visibility: hidden;
+}
+
+#catBackground{
+    background-color: #DCE1E9;
+    width: 95%;
+    height: 100%;
+    border-radius: 25px;
+    border: 1px solid black;
+    margin: auto;
+    overflow-x: hidden;
+}
+
+#catUl{
+    display: flex;
+    flex-wrap: wrap;
+    list-style-type: none; 
+}
+
+.catLi{
+    margin-right: 2.75%;
+    margin-bottom: 1%;
+}
+
+.catButton{
+    background-color: rgb(224, 223, 223);
+}
+
+#catBackground{
+    margin-top: 1%;
+}
+
+/* RWD */
+.row {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.col {
+    width: 100%;
+}
+
+.col-1  { width: 8.33%;}
+.col-2  { width: 16.66%;  }
+.col-3  { width: 25%; }
+.col-4  { width: 33.33%; }
+.col-5  { width: 41.66%; }
+.col-6  { width: 50%; }
+.col-7  { width: 58.33%;  }
+.col-8  { width: 66.66%;}
+.col-9  { width: 75%; }
+.col-10 { width: 83.33%; }
+.col-11 { width: 91.66%; }
+.col-12 { width: 100%;  }
+
+@media (max-width: 768px) {
+    .col {
+    width: 100% !important;
+    }
+}

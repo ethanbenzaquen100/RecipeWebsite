@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles/main.css">
+    <title>Cooking Website</title> 
+</head>
+ 
+<body>
+
+    <main>
+
+        <div id="catBackground">
+            <h1 class="title">Categories</h1>
+            <ul id="catUl"></ul>
+        </div>
+        <br>
+        <div id="recipe">
+
+            <div class="row">
+                <h1 class="title col-12" id="title"></h1>
+            </div>
+
+            <h2 id="ingredientTitle">Ingredients</h2>
+            <div class="row">
+                <ul id="ingredients" class="col-1"></ul>
+
+                <p id="instructions" class="col-6"></p>
+                <img class="col-3" id="mealImg" src="" alt="Picture of meal">
+
+            </div>
+
+        </div>
+
+        <div class="btnContainer">
+            <button id="left" class="btn">Left</button>
+            <button id="right" class="btn">Right</button>
+        </div>
+
+        <button id="getRandom">Get Random Meal</button>
+
+
+    </main>
+
+    <script src="scripts/main.js"></script>
+</body>
+
+</html>
